@@ -1,0 +1,7 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer base { body { @apply bg-ivory font-sans text-ink; } h1, h2, h3 { @apply font-display font-medium leading-tight; } :focus-visible { @apply outline outline-2 outline-offset-2 outline-deeprose; } }
+@layer components {
+  .wrap { @apply mx-auto max-w-7xl px-5; }
+  .btn { @apply inline-flex min-h-[44px] items-center rounded-full bg-deeprose px-7 font-semibold text-white hover:bg-plum; }
+  .field { @apply mt-1 min-h-[44px] w-full rounded-xl border border-champagne bg-white px-4 py-2; }
+}
